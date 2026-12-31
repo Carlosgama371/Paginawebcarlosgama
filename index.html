@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sitio personal de Carlos Gama.">
+  <meta name="color-scheme" content="light dark">
+  <title>Carlos Gama</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="header wrap">
+    <a class="brand" href="./">Carlos Gama</a>
+    <nav aria-label="Navegación principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="theme-button" type="button" aria-pressed="false" hidden>Modo oscuro</button>
+  </header>
+
+  <main class="wrap" id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="kicker">Sitio personal</p>
+        <h1 id="titulo">Carlos<br>Gama<span>.</span></h1>
+        <p>Un espacio para compartir mis proyectos y seguir su evolución.</p>
+        <a class="button" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="orbit orbit-outer"></span>
+        <span class="orbit orbit-inner"></span>
+        <span class="art-dot"></span>
+        <span class="monogram">CG</span>
+      </div>
+    </section>
+
+    <section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Proyectos</h2>
+      <article class="project">
+        <div>
+          <h3>Este sitio web</h3>
+          <p>Consulta el código fuente y el historial de cambios de esta página.</p>
+        </div>
+        <a href="https://github.com/Carlosgama371/Paginawebcarlosgama/commits/main/">Ver historial <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+      <a href="https://github.com/Carlosgama371">Carlosgama371 en GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">Carlos Gama</footer>
+</body>
+</html>
